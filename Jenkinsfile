@@ -19,7 +19,7 @@ pipeline {
             steps {
                 sh '''
                 docker rm -f shopping-app || true
-                docker run -d -p 8081:80 --name shopping-app shopping-app:latest
+                docker run -d -p 8085:80 --name shopping-app shopping-app:latest
                 '''
             }
         }
